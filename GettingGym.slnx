@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="GettingGym.Domain.UnitTests/GettingGym.Domain.UnitTests.csproj" Id="eb061bff-5258-43c9-8a64-3f1f44eb516a" />
+  <Project Path="GettingGym.Domain/GettingGym.Domain.csproj" Id="e6fa4661-9584-41c7-8586-7e7294fbc056" />
+</Solution>
