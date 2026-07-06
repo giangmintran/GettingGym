@@ -1,3 +1,5 @@
+using ErrorOr;
+
 namespace GettingGym.Domain
 {
     public class Session
@@ -26,18 +28,20 @@ namespace GettingGym.Domain
             _endTime = endTime;
         }
 
-        public void CancelReservation(Participant participant, IDateTimeProvider dateTimeProvider)
+        public ErrorOr<Success> CancelReservation(Participant participant, IDateTimeProvider dateTimeProvider)
         {
             //Session time - current time < 24 hours
             if (IsTooCloseSession(dateTimeProvider.UtcNow))
             {
-                throw new Exception("Cannot cancel reservation less than 24 hours before the session.");
+                return SessionErrors.CannotCancelReservationTooCloseToSession;
             }
 
             if (!_participantIds.Remove(participant.Id))
             {
-                throw new Exception("Reservation not found.");
+                return SessionErrors.ReservationNotFound;
             }
+
+            return Result.Success;
         }
 
         private bool IsTooCloseSession(DateTime utcNow)
@@ -48,13 +52,14 @@ namespace GettingGym.Domain
 
         }
 
-        public void ReserveSpot(Participant participant)
+        public ErrorOr<Success> ReserveSpot(Participant participant)
         {
             if (_participantIds.Count >= _maxParticipation)
             {
-                throw new Exception("Cannot have more reservations than the maximum allowed.");
+                return SessionErrors.CannotHaveReservationsThanParticipants;
             }
             _participantIds.Add(participant.Id);
+            return Result.Success;
         }
     }
 }

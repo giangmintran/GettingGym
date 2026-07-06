@@ -20,14 +20,16 @@ namespace GettingGym.Domain.UnitTests
 
             //Act
             //Add participant 1 to the session
-            session.ReserveSpot(participant1);
+            var result1 = session.ReserveSpot(participant1);
             //Add participant 2 to the session
-            var action = () => session.ReserveSpot(participant2);
+            var result2 = session.ReserveSpot(participant2);
 
             //Assert
             //Participant 1 should be added successfully
+            result1.IsError.Should().BeFalse();
             //Participant 2 should fail to be added
-            action.Should().ThrowExactly<Exception>();
+            result2.IsError.Should().BeTrue();
+            result2.FirstError.Should().Be(SessionErrors.CannotHaveReservationsThanParticipants);
         }
 
         [Fact]
@@ -47,16 +49,18 @@ namespace GettingGym.Domain.UnitTests
             //Act
             //Cancel the reservation less than 24 hours before the session
             //Add participant to the session
-            session.ReserveSpot(participant);
 
             var cancellationDateTime = Constants.Session.Date.ToDateTime(TimeOnly.MinValue);
             //Try to cancel the reservation less than 30 minutes before the session starts
-            var action = () => session.CancelReservation(
+            var result = session.ReserveSpot(participant);
+            var cancelReservationResult = session.CancelReservation(
                 participant, 
                 new TestDateTimeProvider(fixedDateTime: cancellationDateTime));
             //Assert
             //Cancellation should fail
-            action.Should().ThrowExactly<Exception>();
+            result.IsError.Should().BeFalse();
+            cancelReservationResult.IsError.Should().BeTrue();
+            cancelReservationResult.FirstError.Should().Be(SessionErrors.CannotCancelReservationTooCloseToSession);
         }
     }
 }
