@@ -1,4 +1,7 @@
 <Solution>
-  <Project Path="GettingGym.Domain.UnitTests/GettingGym.Domain.UnitTests.csproj" Id="eb061bff-5258-43c9-8a64-3f1f44eb516a" />
-  <Project Path="GettingGym.Domain/GettingGym.Domain.csproj" Id="e6fa4661-9584-41c7-8586-7e7294fbc056" />
+  <Project Path="src/GettingGym.Api/GettingGym.Api.csproj" Id="a70aa5eb-3c78-4ed1-b6ff-c4d0b9ad992c" />
+  <Project Path="src/GettingGym.Application/GettingGym.Application.csproj" Id="3c0d461c-fc4a-45fb-ba54-75eb5d119b06" />
+  <Project Path="src/GettingGym.Domain/GettingGym.Domain.csproj" Id="a9759e61-dff6-4c00-8f4e-4f7fab8c88e7" />
+  <Project Path="src/GettingGym.Infrastructure/GettingGym.Infrastructure.csproj" Id="5ccf5e2e-825c-4202-a7f3-fb3218b15505" />
+  <Project Path="test/GettingGym.Domain.UnitTests/GettingGym.Domain.UnitTests.csproj" Id="39082240-4918-4044-85d2-f7a4deffb9c0" />
 </Solution>

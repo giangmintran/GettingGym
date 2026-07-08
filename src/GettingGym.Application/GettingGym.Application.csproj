@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Folder Include="Common\" />
+    <Folder Include="Participants\Commands\" />
+    <Folder Include="Participants\Events\" />
+    <Folder Include="Participants\Queries\" />
+    <Folder Include="Profiles\Commands\" />
+    <Folder Include="Profiles\Common\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\GettingGym.Domain\GettingGym.Domain.csproj" />
+  </ItemGroup>
+
+</Project>
