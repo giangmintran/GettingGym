@@ -1,4 +1,6 @@
-﻿namespace GettingGym.Domain.TrainerAggregate
+﻿using ErrorOr;
+
+namespace GettingGym.Domain.TrainerAggregate
 {
     public static class TrainerErrors
     {

@@ -2,6 +2,7 @@
 using GettingGym.Domain.Common;
 using GettingGym.Domain.Common.Entities;
 using GettingGym.Domain.Common.ValueObjects;
+using GettingGym.Domain.SessionAggregate;
 
 namespace GettingGym.Domain.ParticipantAggregate
 {

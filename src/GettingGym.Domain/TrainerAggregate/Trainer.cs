@@ -3,11 +3,6 @@ using GettingGym.Domain.Common;
 using GettingGym.Domain.Common.Entities;
 using GettingGym.Domain.Common.ValueObjects;
 using GettingGym.Domain.SessionAggregate;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
 namespace GettingGym.Domain.TrainerAggregate
 {

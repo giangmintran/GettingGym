@@ -2,11 +2,6 @@
 using GettingGym.Domain.Common;
 using GettingGym.Domain.GymAggregate;
 using GettingGym.Domain.SubscriptionAggregate.Events;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
 namespace GettingGym.Domain.SubscriptionAggregate
 {

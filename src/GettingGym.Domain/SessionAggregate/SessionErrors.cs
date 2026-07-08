@@ -1,4 +1,6 @@
-﻿namespace GettingGym.Domain.SessionAggregate
+﻿using ErrorOr;
+
+namespace GettingGym.Domain.SessionAggregate
 {
     public static class SessionErrors
     {

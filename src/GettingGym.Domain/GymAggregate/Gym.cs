@@ -1,6 +1,8 @@
 ﻿using ErrorOr;
 using GettingGym.Domain.Common;
 using GettingGym.Domain.GymAggregate.Events;
+using GettingGym.Domain.RoomAggregate;
+using GettingGym.Domain.TrainerAggregate;
 
 namespace GettingGym.Domain.GymAggregate
 {

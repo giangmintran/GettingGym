@@ -1,6 +1,6 @@
 using GettingGym.Domain.RoomAggregate;
 
-namespace GettingGym.Application;
+namespace GettingGym.Application.Common.Interfaces;
 
 public interface IRoomsRepository
 {

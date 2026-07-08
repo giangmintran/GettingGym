@@ -8,11 +8,6 @@
 
   <ItemGroup>
     <Folder Include="Common\" />
-    <Folder Include="Participants\Commands\" />
-    <Folder Include="Participants\Events\" />
-    <Folder Include="Participants\Queries\" />
-    <Folder Include="Profiles\Commands\" />
-    <Folder Include="Profiles\Common\" />
   </ItemGroup>
 
   <ItemGroup>

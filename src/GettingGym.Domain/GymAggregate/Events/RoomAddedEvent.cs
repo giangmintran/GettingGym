@@ -1,4 +1,5 @@
 ﻿using GettingGym.Domain.Common;
+using GettingGym.Domain.RoomAggregate;
 
 namespace GettingGym.Domain.GymAggregate.Events
 {

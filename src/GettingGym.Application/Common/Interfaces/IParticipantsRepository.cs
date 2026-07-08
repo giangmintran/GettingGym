@@ -1,6 +1,7 @@
+using GettingGym.Application.Profiles.Common;
 using GettingGym.Domain.ParticipantAggregate;
 
-namespace GettingGym.Application;
+namespace GettingGym.Application.Common.Interfaces;
 
 public interface IParticipantsRepository
 {

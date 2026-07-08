@@ -1,6 +1,8 @@
+using GettingGym.Application.Profiles.Common;
 using GettingGym.Domain.AdminAggregate;
 
-namespace GettingGym.Application;
+namespace GettingGym.Application.Common.Interfaces;
+
 public interface IAdminsRepository
 {
     Task AddAdminAsync(Admin participant);

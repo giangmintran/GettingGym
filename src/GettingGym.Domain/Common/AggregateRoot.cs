@@ -12,7 +12,6 @@
         {
             var copy = _domainEvents.ToList();
             _domainEvents.Clear();
-
             return copy;
         }
 

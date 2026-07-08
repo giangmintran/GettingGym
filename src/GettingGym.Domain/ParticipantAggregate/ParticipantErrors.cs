@@ -1,4 +1,6 @@
-﻿namespace GettingGym.Domain.ParticipantAggregate
+﻿using ErrorOr;
+
+namespace GettingGym.Domain.ParticipantAggregate
 {
     public static class ParticipantErrors
     {

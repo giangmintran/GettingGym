@@ -1,3 +1,4 @@
+using GettingGym.Application.Common.Interfaces;
 using GettingGym.Domain.SubscriptionAggregate.Events;
 
 using MediatR;

@@ -1,5 +1,7 @@
-﻿using GettingGym.Domain.Common;
+﻿using ErrorOr;
+using GettingGym.Domain.Common;
 using GettingGym.Domain.Common.EventualConsistency;
+using GettingGym.Domain.SessionAggregate;
 
 namespace GettingGym.Domain.RoomAggregate.Events
 {

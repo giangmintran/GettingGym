@@ -2,6 +2,7 @@
 using GettingGym.Domain.Common;
 using GettingGym.Domain.Common.Entities;
 using GettingGym.Domain.RoomAggregate.Events;
+using GettingGym.Domain.SessionAggregate;
 
 namespace GettingGym.Domain.RoomAggregate
 {

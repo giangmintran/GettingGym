@@ -1,4 +1,6 @@
-﻿namespace GettingGym.Domain.SubscriptionAggregate
+﻿using ErrorOr;
+
+namespace GettingGym.Domain.SubscriptionAggregate
 {
     public static class SubscriptionErrors
     {
