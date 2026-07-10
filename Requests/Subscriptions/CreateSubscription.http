@@ -1,7 +1,26 @@
+### Create Subscription Free
 POST {{host}}/subscriptions
 Content-Type: application/json
 
 {
     "SubscriptionType": "Free",
+    "AdminId": "{{adminId}}"
+}
+
+#### Create Subscription Paid
+POST {{host}}/subscriptions
+Content-Type: application/json
+
+{
+    "SubscriptionType": "Paid",
+    "AdminId": "{{adminId}}"
+}
+
+#### Create Subscription Trial
+POST {{host}}/subscriptions 
+Content-Type: application/json
+
+{
+    "SubscriptionType": "Trial",
     "AdminId": "{{adminId}}"
 }
